@@ -2,8 +2,8 @@ To uncover potential compliance issues in your Open Source project now you will 
 
 ## Supported Format
 
-- CycloneXD
-- SPDX
+- CycloneXD [https://cyclonedx.org/docs/1.5/json/](https://cyclonedx.org/docs/1.5/json/)
+- SPDX [https://spdx.github.io/spdx-spec/v2.3/](https://spdx.github.io/spdx-spec/v2.3/)
 - Custom JSON Format: see example
 ```
 {
